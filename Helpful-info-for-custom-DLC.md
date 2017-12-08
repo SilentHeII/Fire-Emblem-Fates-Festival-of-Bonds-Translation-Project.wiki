@@ -8,7 +8,7 @@ Hexadecimal `C8(X-1)+D0`
 
 Where X is the slot number you want. The resulting number is the offset for your slot. The offset for the icon is 192 (C0) bytes ahead.
 
-Here is a general structure of each slot provided by Omegablu on gbatemp:
+Here is a general structure of each slot provided by DeathChaos on gbatemp:
 > 0x0-0x3F: DLC title
 
 > 0x40-0xBF: DLC description

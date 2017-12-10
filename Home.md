@@ -1,1 +1,1 @@
-Welcome to the Fire-Emblem-Fates-Festival-of-Bonds-Translation-Project wiki!
+Here's a tutorial for all you unfortunate ones who can't into custom DLC.

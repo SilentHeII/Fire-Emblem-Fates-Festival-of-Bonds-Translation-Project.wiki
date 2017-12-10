@@ -77,4 +77,30 @@ Here is a general structure of each slot provided by DeathChaos on gbatemp:
 |59|`00000067.app`|IV: Light's Sacrifice|
 |60|`0000006e.app`|V: Endless Dawn|
 |61|`0000006f.app`|End: Lost in the Waves|
-
+## DLC content (European Version)
+|Slot occupied|NCCH Container|Contents of DLC|
+|---|---|---|
+|0|`00000062.app`|Icons and info for Dragon's Gate|
+|1|`00000001.app`|Fire Emblem Fates:Birthright|
+|2|`00000002.app`|Fire Emblem Fates:Conquest|
+|3|`00000003.app`|Fire Emblem Fates:Revelations|
+|9|`00000048.app`|Ghostly Gold|
+|10|`00000045.app`|Boo Camp|
+|11|`00000049.app`|Museum Melee|
+|12|`00000046.app`|Beach Brawl|
+|13|`0000004b.app`|Royal Royale|
+|14|`0000003b.app`|Before Awakening|
+|15|`0000004d.app`|Hidden Truths 1|
+|16|`0000004e.app`|Hidden Truths 2|
+|39|`00000050.app`|Vanguard Dawn|
+|40|`00000052.app`|Anna on the Run|
+|49|`00000054.app`|Ballistician Blitz|
+|50|`00000057.app`|Witches' Trial|
+|51|`00000055.app`|A Gift From Anna|
+|53|`00000059.app`|Another Gift from Anna|
+|56|`0000005c.app`|I: In Endless Dreams|
+|57|`0000005d.app`|II: Realms Collide|
+|58|`0000005e.app`|III: The Changing Tide|
+|59|`00000063.app`|IV: Light's Sacrifice|
+|60|`00000064.app`|V: Endless Dawn|
+|61|`00000065.app`|End: Lost in the Waves|

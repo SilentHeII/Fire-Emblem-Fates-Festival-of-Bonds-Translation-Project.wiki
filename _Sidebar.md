@@ -13,3 +13,5 @@
 [4. Rebuilding the DLC (EU)](https://github.com/SilentHeII/Fire-Emblem-Fates-Festival-of-Bonds-Translation-Project/wiki/4.-Rebuilding-the-DLC-(EU))
 
 [Helpful info for Custom DLC](https://github.com/SilentHeII/Fire-Emblem-Fates-Festival-of-Bonds-Translation-Project/wiki/Helpful-info-for-custom-DLC)
+
+[Rebuilding the Japanese DLC](https://github.com/SilentHeII/Fire-Emblem-Fates-Festival-of-Bonds-Translation-Project/wiki/Rebuilding-the-Japanese-DLC)

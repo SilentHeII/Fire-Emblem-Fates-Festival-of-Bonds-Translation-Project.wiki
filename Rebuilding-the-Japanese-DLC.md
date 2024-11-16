@@ -4,7 +4,7 @@ I'm going to assume you already know how to take the DLC.cia and get the NCCH co
 ## What you will need:
 1. Get the latest versions of [ctrtool and makerom](https://github.com/3DSGuy/Project_CTR/releases)
 2. [Fire Emblem Archive Tool](https://github.com/SciresM/FEAT/releases) Is this 7 year old tool still relevant?
-3. [RomFS Builder](https://github.com/SciresM/RomFS-Builder/releases) Again, is there better options now?
+3. [RomFS Builder](https://github.com/SciresM/RomFS-Builder/releases) Again, are there better options now?
 
 ## Extraction
 1. I extracted the `FE_FATES_uncensored_v1.1.cia` using the command:

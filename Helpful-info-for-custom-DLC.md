@@ -53,30 +53,30 @@ Here is a general structure of each slot provided by DeathChaos on gbatemp:
 |3|`00000019.app`|Fire Emblem Fates:Revelations|
 |4|`0000001a.app`|Special Edition Revelations download?|
 |9|`0000001c.app`|Ghostly Gold|
-|10|`0000001d.app`|Boo Camp|
-|11|`00000042.app`|Museum Melee|
-|12|`0000001f.app`|Beach Brawl|
-|13|`00000020.app`|Royal Royale|
-|14|`00000029.app`|Before Awakening|
-|15|`0000003f.app`|Hidden Truths 1|
-|16|`00000040.app`|Hidden Truths 2|
-|29|`00000038.app`|Cipher Marth|
-|30|`00000039.app`|Cipher Lucina|
-|31|`0000003a.app`|Cipher Minerva|
-|39|`0000004a.app`|Vanguard Dawn|
-|40|`00000057.app`|Anna on the Run|
-|49|`0000005e.app`|Ballistician Blitz|
-|50|`0000005f.app`|Witches' Trial|
-|51|`0000005a.app`|A Gift From Anna|
-|53|`00000061.app`|Another Gift from Anna|
-|54|`00000063.app`|Spring Scramble|
-|55|`0000006c.app`|Fall Scramble|
-|56|`0000006e.app`|I: In Endless Dreams|
-|57|`00000065.app`|II: Realms Collide|
-|58|`00000066.app`|III: The Changing Tide|
-|59|`00000067.app`|IV: Light's Sacrifice|
-|60|`0000006e.app`|V: Endless Dawn|
-|61|`0000006f.app`|End: Lost in the Waves|
+|10 (0A)|`0000001d.app`|Boo Camp|
+|11 (0B)|`00000042.app`|Museum Melee|
+|12 (0C)|`0000001f.app`|Beach Brawl|
+|13 (0D)|`00000020.app`|Royal Royale|
+|14 (0E)|`00000029.app`|Before Awakening|
+|15 (0F)|`0000003f.app`|Hidden Truths 1|
+|16 (10)|`00000040.app`|Hidden Truths 2|
+|29 (1D)|`00000038.app`|Cipher Marth|
+|30 (1E)|`00000039.app`|Cipher Lucina|
+|31 (1F)|`0000003a.app`|Cipher Minerva|
+|39 (27)|`0000004a.app`|Vanguard Dawn|
+|40 (28)|`00000057.app`|Anna on the Run|
+|49 (31)|`0000005e.app`|Ballistician Blitz|
+|50 (32)|`0000005f.app`|Witches' Trial|
+|51 (33)|`0000005a.app`|A Gift From Anna|
+|53 (35)|`00000061.app`|Another Gift from Anna|
+|54 (36)|`00000063.app`|Spring Scramble|
+|55 (37)|`0000006c.app`|Fall Scramble|
+|56 (38)|`00000065.app`|I: In Endless Dreams|
+|57 (39)|`00000066.app`|II: Realms Collide|
+|58 (3A)|`00000067.app`|III: The Changing Tide|
+|59 (3B)|`0000006d.app`|IV: Light's Sacrifice|
+|60 (3C)|`0000006e.app`|V: Endless Dawn|
+|61 (3D)|`0000006f.app`|End: Lost in the Waves|
 ## DLC content (European Version)
 |Slot occupied|NCCH Container|Contents of DLC|
 |---|---|---|

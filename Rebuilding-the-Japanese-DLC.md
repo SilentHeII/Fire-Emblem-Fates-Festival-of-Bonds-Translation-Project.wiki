@@ -1,5 +1,5 @@
 ## Overview
-I'm going to assume you already know how to take the DLC.cia and get the NCCH containers, etc. But for the same of completeness, I'm going to show you my method for completeness sake.
+I'm going to assume you already know how to take the DLC.cia and get the NCCH containers, etc. But for the sake of completeness, I'm going to show you my method for completeness sake.
 
 ## What you will need:
 1. Get the latest versions of [ctrtool and makerom](https://github.com/3DSGuy/Project_CTR/releases)
